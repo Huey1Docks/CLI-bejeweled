@@ -57,9 +57,9 @@ Cursor navigation: Move around the grid using keys `w`,`a`,`s`,`d`.
 
 
 ## Dev Notes
-- Classes
-      - Bejeweled: Handles the game grid, initialization, swapping logic, match detection, cascading combos, and score tracking.
-      - Cursor: Handles cursor movement and selection of boxes. The cursor calls back to Bejeweled to trigger swaps.
-      - Screen: Static API for command-line rendering. Used to update the grid, highlight the cursor, and render messages.
+Classes:
+- Bejeweled: Handles the game grid, initialization, swapping logic, match detection, cascading combos, and score tracking.
+- Cursor: Handles cursor movement and selection of boxes. The cursor calls back to Bejeweled to trigger swaps.
+- Screen: Static API for command-line rendering. Used to update the grid, highlight the cursor, and render messages.
 
 
