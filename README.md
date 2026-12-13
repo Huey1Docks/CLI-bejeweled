@@ -9,7 +9,9 @@ Bejeweled requires you to match three or more of the same item in a row, either 
 Example:
 
 ```
- 🥝 🍓 🥥 🍇 🍊 🍇 🥝 🍇 🍊
+ 🥝 🍓 🥥
+ 🍇 🍊 🍇
+ 🥝 🍇 🍊
 ```
 
 Swapping the middle `🍊` with the `🍇` below it will match three `🍇` in a row.
@@ -23,19 +25,24 @@ Swapping the middle `🍊` with the `🍇` below it will match three `🍇` in a
 The `🍇`s disappear new items fall in from the top to fill in the blank spots.
 
 ```
- 🥝 🍋 🍊 🥝 🍓 🥥 🥝 🍊 🍊
+ 🥝 🍋 🍊 
+ 🥝 🍓 🥥 
+ 🥝 🍊 🍊
 ```
 
 In this case, a new `🥝` fell down, triggering a combo.
 
 ```
-    🍋 🍊 🍓 🥥 🍊 🍊
+ 🍋 🍊 🍓 
+ 🥥 🍊 🍊
 ```
 
 Again, new items fall in to replace the completed `🥝`s.
 
 ```
- 🍓 🍋 🍊 🍇 🍓 🥥 🍋 🍊 🍊
+ 🍓 🍋 🍊 
+ 🍇 🍓 🥥 
+ 🍋 🍊 🍊
 ```
 
 There are no more matches, so the player can take their next turn.
